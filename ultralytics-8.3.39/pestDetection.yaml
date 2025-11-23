@@ -1,0 +1,30 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# African-wildlife dataset by Ultralytics
+# Documentation: https://docs.ultralytics.com/datasets/detect/african-wildlife/
+# Example usage: yolo train data=african-wildlife.yaml
+# parent
+# ├── ultralytics
+# └── datasets
+#     └── african-wildlife  ← downloads here (100 MB)
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: D:/Competition/PestDiseaseDetection/YoloV11/ultralytics-8.3.39/datasets/Data # dataset root dir
+train: D:/Competition/PestDiseaseDetection/YoloV11/ultralytics-8.3.39/datasets/Data/images/train # train images (relative to 'path') 1052 images
+val: D:/Competition/PestDiseaseDetection/YoloV11/ultralytics-8.3.39/datasets/Data/images/val # val images (relative to 'path') 225 images
+test:  # test images (relative to 'path') 227 images
+
+# Classes
+names:
+  0: Anticarsia_gemmatalis
+  1: Coccinellidae
+  2: Diabrotica_speciosa
+  3: Edessa_meditabunda
+  4: Euschistus_heros_adulto
+  5: Euschistus_heros_ninfa
+  6: Gastropoda
+  7: Lagria_villosa
+  8: Nezara_viridula_adulto
+  9: Nezara_viridula_ninfa
+  10: Rhammatocerus_schistocercoides
+  11: Spodoptera_albula
+
